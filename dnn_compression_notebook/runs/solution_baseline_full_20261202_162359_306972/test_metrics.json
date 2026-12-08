@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/Users/huanchi/Documents/ECE1512/Project B/ECE1512-Project-B/dnn_compression_notebook/runs/solution_baseline_full_20261202_162359_306972/best.pt",
+  "mse": 0.00040603608562525946,
+  "psnr": 34.542653582422865,
+  "ssim": 0.952259194729897,
+  "estimated_bpp": 1.7085002412650792,
+  "loss": 0.0005768861097517673
+}

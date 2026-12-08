@@ -1,0 +1,77 @@
+{
+  "metrics": [
+    {
+      "method": "DNN",
+      "images": 1576,
+      "actual_bpp": 1.2595994826155306,
+      "mean_psnr": 34.54265128658508,
+      "mean_ssim": 0.9522769279437622,
+      "estimated_bpp": 1.708500370988386
+    },
+    {
+      "method": "JPEG Q1",
+      "images": 1576,
+      "actual_bpp": 0.342658118973179,
+      "mean_psnr": 20.88348371970472,
+      "mean_ssim": 0.5680515346717714,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q10",
+      "images": 1576,
+      "actual_bpp": 0.5902707184321923,
+      "mean_psnr": 26.374410738194655,
+      "mean_ssim": 0.771614444096984,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q20",
+      "images": 1576,
+      "actual_bpp": 0.8676677108399347,
+      "mean_psnr": 28.880091976998422,
+      "mean_ssim": 0.8383117560959105,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q30",
+      "images": 1576,
+      "actual_bpp": 1.1067976832417052,
+      "mean_psnr": 30.244666847480737,
+      "mean_ssim": 0.8685623394126819,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q50",
+      "images": 1576,
+      "actual_bpp": 1.4941284464853424,
+      "mean_psnr": 31.851009339850567,
+      "mean_ssim": 0.8988663315924291,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q70",
+      "images": 1576,
+      "actual_bpp": 2.002162766980486,
+      "mean_psnr": 33.3942079326223,
+      "mean_ssim": 0.9222370714781248,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q90",
+      "images": 1576,
+      "actual_bpp": 3.735393672716175,
+      "mean_psnr": 36.948089373293264,
+      "mean_ssim": 0.9579301720797108,
+      "estimated_bpp": null
+    }
+  ],
+  "used_codewords": 212,
+  "dnn_coding_modes": {
+    "zlib": 545,
+    "arithmetic-left": 450,
+    "arithmetic-up": 581
+  },
+  "codebook_size": 256,
+  "jpeg_subsampling": 0,
+  "rate_definition": "DNN: compressed latent payload bytes only; JPEG: complete JPEG file bytes; shared model excluded"
+}

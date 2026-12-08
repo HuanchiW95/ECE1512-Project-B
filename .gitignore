@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# dataset is downloaded separately (see README); never commit it
+data_1um_bicubic/
+# large/intermediate training artefacts (selected checkpoints are added explicitly)
+runs/
+runs_scratch/
+*.zip
+logs/
+runs_ablation/
+# report is kept out of the public repository
+report/

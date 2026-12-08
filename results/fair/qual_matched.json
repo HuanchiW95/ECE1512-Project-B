@@ -1,0 +1,28 @@
+[
+ {
+  "index": 200,
+  "image": "000200_BY63_R02.png_crop_807.png",
+  "dnn_payload_bytes": 9305,
+  "dnn_header_bytes_mean": 163.7,
+  "jpeg_quality": 33,
+  "jpeg_scan_bytes": 9258,
+  "jpeg_file_bytes": 9597,
+  "dnn_psnr": 31.91453742980957,
+  "dnn_ssim": 0.9363199472427368,
+  "jpeg_psnr": 30.262569427490234,
+  "jpeg_ssim": 0.8753644227981567
+ },
+ {
+  "index": 600,
+  "image": "000600_023.png_crop_4791.png",
+  "dnn_payload_bytes": 16212,
+  "dnn_header_bytes_mean": 163.7,
+  "jpeg_quality": 38,
+  "jpeg_scan_bytes": 16270,
+  "jpeg_file_bytes": 16609,
+  "dnn_psnr": 31.809471130371094,
+  "dnn_ssim": 0.9672122597694397,
+  "jpeg_psnr": 28.029502868652344,
+  "jpeg_ssim": 0.9117965698242188
+ }
+]

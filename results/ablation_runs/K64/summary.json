@@ -1,0 +1,81 @@
+{
+  "name": "K64",
+  "args": {
+    "name": "K64",
+    "K": 64,
+    "lam": 0.0001,
+    "no_st": false,
+    "fixed_tau": false,
+    "norelax": false,
+    "seed": 1512,
+    "epochs": 40,
+    "eval_ckpt": null,
+    "smoke": false
+  },
+  "train": {
+    "best_epoch": 38,
+    "val_psnr": 32.599535102844236,
+    "val_ssim": 0.9359016156196595,
+    "val_est_bpp": 1.288076798915863,
+    "train_seconds": 1817.7338494580035,
+    "warmup": {
+      "warmup_epochs": 8,
+      "warmup_seconds": 302.36722895799903,
+      "training_mse": [
+        0.005821513055236721,
+        0.001001918581044201,
+        0.0006644741724172611,
+        0.00048514329779231137,
+        0.00037640337005110557,
+        0.00031574831182925835,
+        0.0002965353525727373,
+        0.0002120603763642464
+      ],
+      "initialization_vectors": 32768,
+      "temperature_start": 0.061121705919504166,
+      "temperature_end": 0.006112170591950417
+    },
+    "train_config": {
+      "epochs": 40,
+      "lr": 0.0002,
+      "rate_weight": 0.0001,
+      "temperature_start": 0.061121705919504166,
+      "temperature_end": 0.012224341183900833
+    },
+    "model_config": {
+      "width": 64,
+      "latent_dim": 16,
+      "levels": 1,
+      "codebook_size": 64,
+      "straight_through": true
+    }
+  },
+  "test": {
+    "images": 1576,
+    "psnr": 32.664401128207366,
+    "ssim": 0.9361347211193918,
+    "bpp_payload": 0.9457968275209456,
+    "bpp_with_header": 0.9634877942819816,
+    "header_bytes_mean": 163.6060606060606,
+    "est_bpp": 1.2805232181766917,
+    "used_codewords": 56,
+    "codebook_size": 64,
+    "coder_bpp": {
+      "fixed_length": 1.5,
+      "zlib": 1.1071185785265136,
+      "arith_left": 0.9619270815036973,
+      "arith_up": 0.9569089159626227,
+      "best_of_3": 0.9457968275209456,
+      "iid_entropy_bound": 1.2541585681133567
+    },
+    "coder_wins": {
+      "zlib": 36,
+      "left": 681,
+      "up": 860
+    },
+    "decode_verified_images": 99
+  },
+  "eval_seconds": 151.26687387500715,
+  "checkpoint_epoch": 38,
+  "rate_definition": "payload bytes only (header and shared model excluded), arithmetic/zlib best-of-3 per image"
+}

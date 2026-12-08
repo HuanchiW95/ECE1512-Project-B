@@ -1,0 +1,37 @@
+{
+  "train": {
+    "count": 12616,
+    "sizes": {
+      "272x272": 12616
+    },
+    "modes": {
+      "RGB": 12616
+    },
+    "source_groups": 98
+  },
+  "val": {
+    "count": 1576,
+    "sizes": {
+      "272x272": 1576
+    },
+    "modes": {
+      "RGB": 1576
+    },
+    "source_groups": 93
+  },
+  "test": {
+    "count": 1576,
+    "sizes": {
+      "272x272": 1576
+    },
+    "modes": {
+      "RGB": 1576
+    },
+    "source_groups": 94
+  },
+  "group_overlap": {
+    "train&val": 93,
+    "train&test": 94,
+    "val&test": 92
+  }
+}

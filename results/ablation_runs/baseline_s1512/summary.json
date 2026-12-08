@@ -1,0 +1,44 @@
+{
+  "name": "baseline_s1512",
+  "args": {
+    "name": "baseline_s1512",
+    "K": 256,
+    "lam": 0.0001,
+    "no_st": false,
+    "fixed_tau": false,
+    "norelax": false,
+    "seed": 1512,
+    "epochs": 40,
+    "eval_ckpt": "dnn_compression_notebook/runs/solution_baseline_full_20261202_162359_306972/best_arithmetic.pt",
+    "smoke": false
+  },
+  "train": {},
+  "test": {
+    "images": 1576,
+    "psnr": 34.54265154678809,
+    "ssim": 0.9522591636416876,
+    "bpp_payload": 1.2595994826155306,
+    "bpp_with_header": 1.2773035562235835,
+    "header_bytes_mean": 163.72727272727272,
+    "est_bpp": 1.708500370988386,
+    "used_codewords": 212,
+    "codebook_size": 256,
+    "coder_bpp": {
+      "fixed_length": 2.0,
+      "zlib": 1.3005753473380992,
+      "arith_left": 1.2992429149175346,
+      "arith_up": 1.2942874601505279,
+      "best_of_3": 1.2595994826155306,
+      "iid_entropy_bound": 1.6678458803644476
+    },
+    "coder_wins": {
+      "zlib": 545,
+      "left": 450,
+      "up": 582
+    },
+    "decode_verified_images": 99
+  },
+  "eval_seconds": 166.46647079099785,
+  "checkpoint_epoch": 33,
+  "rate_definition": "payload bytes only (header and shared model excluded), arithmetic/zlib best-of-3 per image"
+}

@@ -1,0 +1,17 @@
+{
+  "images": 394,
+  "stride": 4,
+  "bpp": {
+    "fixed_length": 2.0,
+    "zlib": 1.3086144020164052,
+    "adaptive_no_tables": 1.3631494475962973,
+    "trained_left": 1.309560415312736,
+    "trained_up": 1.303575858904326,
+    "trained_both": 1.2523981039116154,
+    "best_of_3 (codec)": 1.2680077349691743,
+    "best_of_4 (+both)": 1.2392326835929952
+  },
+  "all_arithmetic_roundtrips_verified": true,
+  "seconds": 238.8818852090044,
+  "checkpoint": "dnn_compression_notebook/runs/solution_baseline_full_20261202_162359_306972/best_arithmetic.pt"
+}

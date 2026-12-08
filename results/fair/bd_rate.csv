@@ -1,0 +1,25 @@
+accounting,jpeg_variant,metric,frontier,bd_rate_pct,ci_lo,ci_hi,n_boot_valid
+payload,jpeg_444 (starter),psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-43.21,-44.2,-42.2,500
+payload,jpeg_444 (starter),ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-60.72,-61.43,-60.0,500
+payload,jpeg_444_opt,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-39.84,-41.0,-38.68,500
+payload,jpeg_444_opt,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-59.45,-60.19,-58.68,500
+payload,jpeg_420,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-46.0,-47.13,-44.92,500
+payload,jpeg_420,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-58.4,-59.32,-57.44,500
+payload,jpeg_420_opt,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-44.29,-45.51,-43.14,500
+payload,jpeg_420_opt,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-57.54,-58.5,-56.54,500
+payload,jpeg_420_opt_prog,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-42.16,-43.39,-40.99,500
+payload,jpeg_420_opt_prog,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-55.61,-56.59,-54.6,500
+payload,webp (reference),psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-28.77,-30.32,-27.32,500
+payload,webp (reference),ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-42.63,-43.66,-41.51,500
+file,jpeg_444 (starter),psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-44.89,-45.84,-43.89,500
+file,jpeg_444 (starter),ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-61.22,-61.91,-60.47,500
+file,jpeg_444_opt,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-40.2,-41.34,-38.97,500
+file,jpeg_444_opt,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-59.24,-60.01,-58.44,500
+file,jpeg_420,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-47.63,-48.69,-46.57,500
+file,jpeg_420,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-59.13,-59.99,-58.22,500
+file,jpeg_420_opt,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-44.57,-45.77,-43.36,500
+file,jpeg_420_opt,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-57.38,-58.3,-56.39,500
+file,jpeg_420_opt_prog,psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-44.13,-45.27,-42.98,500
+file,jpeg_420_opt_prog,ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-56.58,-57.48,-55.61,500
+file,webp (reference),psnr,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-26.77,-28.37,-25.07,500
+file,webp (reference),ssim,lam1e-2+lam1e-3+K64+K128+baseline_s1512+lam0+K512,-40.91,-42.03,-39.8,500

@@ -1,0 +1,13 @@
+group,arm,run,K,lam,psnr,ssim,bpp_payload,bpp_with_header,est_bpp,used_codewords,best_epoch
+A. rate weight lambda,λ=0,lam0,256,0.0,34.548,0.9534,1.3248,1.3425,2.0,223,33
+A. rate weight lambda,λ=1e-4,baseline_s1512,256,0.0001,34.543,0.9523,1.2596,1.2773,1.709,212,notebook run (ep 33)
+A. rate weight lambda,λ=1e-3,lam1e-3,256,0.001,32.491,0.9329,0.8395,0.8573,1.197,177,39
+A. rate weight lambda,λ=1e-2,lam1e-2,256,0.01,27.239,0.8607,0.3762,0.3939,0.652,64,38
+B. codebook size K,K=64,K64,64,0.0001,32.664,0.9361,0.9458,0.9635,1.281,56,38
+B. codebook size K,K=128,K128,128,0.0001,33.724,0.9465,1.152,1.1697,1.528,119,36
+B. codebook size K,K=256,baseline_s1512,256,0.0001,34.543,0.9523,1.2596,1.2773,1.709,212,notebook run (ep 33)
+B. codebook size K,K=512,K512,512,0.0001,35.011,0.957,1.402,1.4197,1.863,368,40
+C. quantization strategy,"straight-through, τ annealed (baseline)",baseline_s1512,256,0.0001,34.543,0.9523,1.2596,1.2773,1.709,212,notebook run (ep 33)
+C. quantization strategy,soft-only forward,soft_only,256,0.0001,27.667,0.845,0.9622,0.9799,1.97,217,1
+C. quantization strategy,fixed τ (no annealing),fixed_tau,256,0.0001,34.135,0.9503,1.2008,1.2185,1.643,199,35
+C. quantization strategy,no relaxation (hard one-hot rate),norelax,256,0.0001,34.548,0.9534,1.3248,1.3425,1.785,223,33
